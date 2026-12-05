@@ -1,0 +1,9 @@
+name: zz-zzc2d6e831
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  zz:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo HELLO_ZZ
